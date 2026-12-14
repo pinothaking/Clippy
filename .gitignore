@@ -1,0 +1,29 @@
+# Dipendenze frontend
+node_modules/
+
+# Build frontend
+dist/
+dist-ssr/
+
+# Build Rust
+src-tauri/target/
+target/
+
+# File generati da Tauri
+src-tauri/gen/schemas/
+
+# macOS
+.DS_Store
+
+# Log
+*.log
+npm-debug.log*
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Variabili d'ambiente e segreti
+.env
+.env.*
